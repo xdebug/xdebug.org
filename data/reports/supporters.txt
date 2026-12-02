@@ -14,3 +14,4 @@
 2026-07-01	IO Belgium	https://www.iodigital.com	+io.svg
 2026-10-01	TYPO3 GmbH	https://typo3.com	typo3.svg
 2026-10-01	JT Web Development	https://www.jamestitcumb.com/	+JTWeb.svg
+2026-12-01	bytesquare GmbH	https://bytesquare.tech	bytesquare.svg
